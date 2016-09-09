@@ -30,5 +30,6 @@
 * CS/MATH [Completed]
 * CS/BIO [In Progress]
 * CS/PHYS
+* Rental page should have a form for renting raspberry pis with a Javascript google calendar marking occupied slots
 
 [Back to top ^](#)
